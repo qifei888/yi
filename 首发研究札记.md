@@ -37,7 +37,7 @@
 ## 来源与比较基准
 
 - [《周易大一统论·总结话语》](https://github.com/qifei888/yi/blob/main/%E5%91%A8%E6%98%93%E5%A4%A7%E4%B8%80%E7%BB%9F%E8%AE%BA-%E6%80%BB%E7%BB%93%E8%AF%9D%E8%AF%AD.docx)，记录方程的正式名称及简称。
-- [《周易大一统论》X1.3](https://github.com/qifei888/yi/blob/main/%E5%91%A8%E6%98%93%E5%A4%A7%E4%B8%80%E7%BB%9F%E8%AE%BAX1.3.doc)，第 2.2 节为层级方程，第 2.3.1 节提出少阴、少阳可视为同一物质的两种状态。
+- [《周易大一统论》X1.3](https://github.com/qifei888/yi/blob/main/output/pdf/%E5%91%A8%E6%98%93%E5%A4%A7%E4%B8%80%E7%BB%9F%E8%AE%BAX1.3.pdf)，第 2.2 节为层级方程，第 2.3.1 节提出少阴、少阳可视为同一物质的两种状态。
 - [《易学基础》](https://github.com/qifei888/yi/blob/main/%E6%98%93%E5%AD%A6%E5%9F%BA%E7%A1%80.md)，整理本框架的阴阳组合、宇宙层级和分合变化。
 - [Englert, “Fringe Visibility and Which-Way Information: An Inequality” (1996)](https://doi.org/10.1103/PhysRevLett.77.2154)，用于双路径干涉的比较。
 
@@ -84,6 +84,6 @@ Can H1 be given physical states, dynamics, and a measurement rule that reproduce
 ## Sources and benchmark
 
 - [Summary Statement on Zhouyi Unification](https://github.com/qifei888/yi/blob/main/%E5%91%A8%E6%98%93%E5%A4%A7%E4%B8%80%E7%BB%9F%E8%AE%BA-%E6%80%BB%E7%BB%93%E8%AF%9D%E8%AF%AD.docx), the Chinese source for the equation’s full name and short name.
-- [Zhouyi Unification, X1.3](https://github.com/qifei888/yi/blob/main/%E5%91%A8%E6%98%93%E5%A4%A7%E4%B8%80%E7%BB%9F%E8%AE%BAX1.3.doc), §§2.2–2.3.1, gives the layer-counting formula and proposes interpreting Shaoyin and Shaoyang as two states of the same substance.
+- [Zhouyi Unification, X1.3](https://github.com/qifei888/yi/blob/main/output/pdf/Zhouyi-Unification-X1.3-English.pdf), §§2.2–2.3.1, gives the layer-counting formula and proposes interpreting Shaoyin and Shaoyang as two states of the same substance.
 - [Zhouyi Foundations](https://github.com/qifei888/yi/blob/main/zhouyi-foundations.en.md), the English translation of the exposition on the symbolic combinations, layers, and changes underlying the hypothesis.
 - [Englert, “Fringe Visibility and Which-Way Information: An Inequality” (1996)](https://doi.org/10.1103/PhysRevLett.77.2154), a quantitative benchmark for two-path interference.
