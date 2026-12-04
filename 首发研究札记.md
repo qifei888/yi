@@ -8,7 +8,7 @@
 
 ## 摘要
 
-《周易大一统论》提出一个源于易学、面向物理大统一研究的物质层级框架。核心假说 H1 认为，不同尺度的物质可能由共同的底层成分逐层构成，少阴与少阳表示该成分的两种基本状态。本文给出已核对的二元组合计数，并提出两个开放问题。M1 研究下层按什么规则构成上层。P1 研究能否为底层状态定义演化和测量规则，并导出可检验的预测。研究者和大模型可以从这些问题出发，建立模型、寻找反例，并与已知物理结果比较。
+《周易大一统论》提出一个源于易学、面向物理大统一研究的物质层级框架。核心假说 H1 认为，不同尺度的物质可能由共同的底层成分逐层构成，少阴与少阳表示该成分的两种基本状态。本文给出已核对的二元组合计数，并提出两个开放问题。M1 研究下层按什么规则构成上层。P1 研究能否为底层状态定义演化和测量规则，并导出可检验的预测。研究者和 AI 可以从这些问题出发，建立模型、寻找反例，并与已知物理结果比较。
 
 **关键词** 周易大一统论、周易、物理大统一、物质层级、底层状态、开放问题
 
@@ -56,7 +56,7 @@ The original Chinese and English text of this note is available under [CC0 1.0](
 
 ## Abstract
 
-Zhouyi Unification outlines a Zhouyi-inspired hierarchical framework for matter as a starting point for research on unification in physics. Its core hypothesis, H1, proposes that matter at different scales may be built in successive layers from a common underlying constituent with two basic states, Shaoyin and Shaoyang. The note establishes a binary counting result and poses two open questions. M1 asks what composition rules can link successive levels. P1 asks how the underlying states could be modeled and measured to yield testable predictions. Researchers and language models can build on these questions by developing models, seeking counterexamples, and comparing their results with established physics.
+Zhouyi Unification outlines a Zhouyi-inspired hierarchical framework for matter as a starting point for research on unification in physics. Its core hypothesis, H1, proposes that matter at different scales may be built in successive layers from a common underlying constituent with two basic states, Shaoyin and Shaoyang. The note establishes a binary counting result and poses two open questions. M1 asks what composition rules can link successive levels. P1 asks how the underlying states could be modeled and measured to yield testable predictions. Researchers and AI can build on these questions by developing models, seeking counterexamples, and comparing their results with established physics.
 
 **Keywords** Zhouyi Unification, Zhouyi, unification in physics, hierarchical structure of matter, foundational states, open problems
 

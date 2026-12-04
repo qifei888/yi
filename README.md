@@ -1,6 +1,6 @@
 # 周易大一统论
 
-面向物理大统一研究的物质层级框架与开放问题。项目从易学出发，提出关于物质底层状态及层间构成的假说，供后续研究者和大模型继续建模、推导及检验。
+面向物理大统一研究的物质层级框架与开放问题。项目从易学出发，提出关于物质底层状态及层间构成的假说，供后续研究者和 AI 继续建模、推导及检验。
 
 **Zhouyi Unification** is a Zhouyi-inspired hierarchical framework for matter, with open questions for researchers and AI studying unification in physics.
 
