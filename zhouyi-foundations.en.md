@@ -4,6 +4,8 @@ A mathematical and physical interpretation of how yin and yang unfold into a lay
 
 English translation: 2026-12-04 · [中文原文](易学基础.md)
 
+Drawing on the Zhouyi ideas that yin and yang are interdependent and that all things take shape level by level, I propose a framework for exploring whether matter at different scales shares a common foundation. Future research on unification in physics can test and develop this framework.
+
 The equation and hierarchy in this theory grew out of my reading of the Zhouyi. I take the interdependence of yin and yang as a principle, their unfolding through successive levels as the structure, and changes through separation and gathering as the relationship between levels. I express this view in the equation below.
 
 $$
