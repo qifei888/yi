@@ -28,18 +28,19 @@
 
 能否规定一组具有明确构成含义的操作，使第二层的 `01`、`10` 恰好生成第三层的六种保留组合，并且用同一规则推广到更高层？请明示允许的操作及其依据，再证明生成结果的覆盖范围，或指出漏项、额外结果及反例。第三层的目标集合为 `001`、`010`、`011`、`100`、`101`、`110`。
 
-**已知符号规则。** 对任一保留串，在左端或右端加一个 `0` 或 `1`，可以恰好覆盖下一层。原因是任一同时含两种符号的串，至少有一对相邻的不同符号。长度至少为 3 时，两端至少有一端不属于这对符号，删去这一端后仍保留两种符号。因而，有意义的后续问题是哪些操作能够表达物理构成，以及在这些操作约束下是否仍能生成目标集合。
+**已知符号规则。** 从第二层起，对任一保留串，在左端或右端加一个 `0` 或 `1`，可以恰好覆盖下一层。原因是任一同时含两种符号的串，至少有一对相邻的不同符号。长度至少为 3 时，两端至少有一端不属于这对符号，删去这一端后仍保留两种符号。因而，有意义的后续问题是哪些操作能够表达物理构成，以及在这些操作约束下是否仍能生成目标集合。
 
 ### P1 · 状态演化与观测
 
 能否为 H1 指定物理状态、演化规则和测量方式，使模型复现至少一个已知实验，并说明什么观测结果能区分该模型与现有解释？双路径干涉可作为候选场景，用条纹可见度与路径可区分度对照现有量子理论。请列明附加假设、计算过程和适用条件。
 
-## 来源与比较基准
+双路径干涉的定量比较可参考 [Englert, “Fringe Visibility and Which-Way Information: An Inequality” (1996)](https://doi.org/10.1103/PhysRevLett.77.2154)。
 
+## 理论来源
+
+- [《易学基础》](https://github.com/qifei888/yi/blob/main/%E6%98%93%E5%AD%A6%E5%9F%BA%E7%A1%80.md)，整理本框架的阴阳组合、宇宙层级和分合变化。
 - [《周易大一统论·总结话语》](https://github.com/qifei888/yi/blob/main/output/pdf/%E5%91%A8%E6%98%93%E5%A4%A7%E4%B8%80%E7%BB%9F%E8%AE%BA-%E6%80%BB%E7%BB%93%E8%AF%9D%E8%AF%AD.pdf)，记录方程的正式名称及简称。
 - [《周易大一统论》X1.3](https://github.com/qifei888/yi/blob/main/output/pdf/%E5%91%A8%E6%98%93%E5%A4%A7%E4%B8%80%E7%BB%9F%E8%AE%BAX1.3.pdf)，第 2.2 节为层级方程，第 2.3.1 节提出少阴、少阳可视为同一物质的两种状态。
-- [《易学基础》](https://github.com/qifei888/yi/blob/main/%E6%98%93%E5%AD%A6%E5%9F%BA%E7%A1%80.md)，整理本框架的阴阳组合、宇宙层级和分合变化。
-- [Englert, “Fringe Visibility and Which-Way Information: An Inequality” (1996)](https://doi.org/10.1103/PhysRevLett.77.2154)，用于双路径干涉的比较。
 
 ---
 
@@ -75,15 +76,16 @@ Represent yin and yang by `0` and `1`. For a positive integer $L$, the symbolic 
 
 Can a specified set of operations with a clear interpretation as composition generate exactly the six retained strings at level 3 from `01` and `10`, and can the same rule extend to higher levels? State and motivate the permitted operations, then prove the claimed coverage or identify omissions, extra outputs, or counterexamples. The target at level 3 is `001`, `010`, `011`, `100`, `101`, and `110`.
 
-**Known symbolic rule.** Adding either bit at either end of a retained string generates exactly the next level. Every string containing both symbols has an adjacent pair of unlike symbols. For a string of length at least three, at least one endpoint lies outside that pair, so deleting that endpoint still leaves both symbols. The remaining question is which operations can represent physical composition and whether they still generate the target set under those constraints.
+**Known symbolic rule.** From level 2 onward, adding either bit at either end of a retained string generates exactly the next level. Every string containing both symbols has an adjacent pair of unlike symbols. For a string of length at least three, at least one endpoint lies outside that pair, so deleting that endpoint still leaves both symbols. The remaining question is which operations can represent physical composition and whether they still generate the target set under those constraints.
 
 ### P1 · Dynamics and observation
 
 Can H1 be given physical states, dynamics, and a measurement rule that reproduce at least one known experiment? What observation could distinguish the resulting model from existing explanations? Two-path interference is one possible test case, with fringe visibility and path distinguishability as comparison quantities. State any additional assumptions, calculations, and scope conditions.
 
-## Sources and benchmark
+For a quantitative benchmark for two-path interference, see [Englert, “Fringe Visibility and Which-Way Information: An Inequality” (1996)](https://doi.org/10.1103/PhysRevLett.77.2154).
 
+## Sources of the framework
+
+- [Zhouyi Foundations](https://github.com/qifei888/yi/blob/main/zhouyi-foundations.en.md), the English translation of the exposition on the symbolic combinations, layers, and changes underlying the hypothesis.
 - [Summary Statement on Zhouyi Unification](https://github.com/qifei888/yi/blob/main/output/pdf/Zhouyi-Unification-Summary-English.pdf), the English translation of the statement naming the equation.
 - [Zhouyi Unification, X1.3](https://github.com/qifei888/yi/blob/main/output/pdf/Zhouyi-Unification-X1.3-English.pdf), §§2.2–2.3.1, gives the layer-counting formula and proposes interpreting Shaoyin and Shaoyang as two states of the same substance.
-- [Zhouyi Foundations](https://github.com/qifei888/yi/blob/main/zhouyi-foundations.en.md), the English translation of the exposition on the symbolic combinations, layers, and changes underlying the hypothesis.
-- [Englert, “Fringe Visibility and Which-Way Information: An Inequality” (1996)](https://doi.org/10.1103/PhysRevLett.77.2154), a quantitative benchmark for two-path interference.
