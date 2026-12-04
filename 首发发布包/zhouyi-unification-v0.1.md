@@ -18,6 +18,8 @@
 
 ## 已知的组合计数
 
+本框架将 $U_L=2^L-2$ 命名为“宇宙空间物质层级架构方程”，简称“宇宙方程”。这一名称出自作者的《总结话语》，原式记作 $U=2^L-2$。
+
 用 `0` 和 `1` 表示阴与阳。对正整数 $L$，第 $L$ 层的符号空间是长度为 $L$ 的全部有序二元串，共有 $2^L$ 种。仅全零串和全一串缺少阴阳中的一方，因此同时含两种符号的组合数为 $U_L=2^L-2$。第一层保留数为零，在本框架中对应无极。第二层保留 `01` 与 `10`，在本文中分别记作少阴与少阳。公式给出组合类型数；这些类型与真实物质状态之间的映射仍待研究。
 
 ## 开放问题
@@ -34,6 +36,7 @@
 
 ## 来源与比较基准
 
+- [《周易大一统论·总结话语》](https://github.com/qifei888/yi/blob/main/%E5%91%A8%E6%98%93%E5%A4%A7%E4%B8%80%E7%BB%9F%E8%AE%BA-%E6%80%BB%E7%BB%93%E8%AF%9D%E8%AF%AD.docx)，记录方程的正式名称及简称。
 - [《周易大一统论》X1.3](https://github.com/qifei888/yi/blob/main/%E5%91%A8%E6%98%93%E5%A4%A7%E4%B8%80%E7%BB%9F%E8%AE%BAX1.3.doc)，第 2.2 节为层级方程，第 2.3.1 节提出少阴、少阳可视为同一物质的两种状态。
 - [《易学基础》](https://github.com/qifei888/yi/blob/main/%E6%98%93%E5%AD%A6%E5%9F%BA%E7%A1%80.md)，整理本框架的阴阳组合、宇宙层级和分合变化。
 - [Englert, “Fringe Visibility and Which-Way Information: An Inequality” (1996)](https://doi.org/10.1103/PhysRevLett.77.2154)，用于双路径干涉的比较。
@@ -62,6 +65,8 @@ Matter at different scales may be built in successive layers from a common under
 
 ## Established counting result
 
+In this framework, $U_L=2^L-2$ is called the “Equation for the Hierarchical Structure of Matter in Cosmic Space,” or the “Universe Equation” for short. The name comes from the author’s Summary Statement, where the formula is written as $U=2^L-2$.
+
 Represent yin and yang by `0` and `1`. For a positive integer $L$, the symbolic space at level $L$ consists of the $2^L$ ordered binary strings of length $L$. Only the all-zero and all-one strings lack one of the two symbols, so $U_L=2^L-2$ strings contain both. Level 1 has no retained strings and corresponds to Wuji in this framework. Level 2 retains `01` and `10`, used here as the symbols for Shaoyin and Shaoyang, respectively. The formula counts symbolic types. A mapping from those types to physical states remains an open problem.
 
 ## Open questions
@@ -78,6 +83,7 @@ Can H1 be given physical states, dynamics, and a measurement rule that reproduce
 
 ## Sources and benchmark
 
+- [Summary Statement on Zhouyi Unification](https://github.com/qifei888/yi/blob/main/%E5%91%A8%E6%98%93%E5%A4%A7%E4%B8%80%E7%BB%9F%E8%AE%BA-%E6%80%BB%E7%BB%93%E8%AF%9D%E8%AF%AD.docx), the Chinese source for the equation’s full name and short name.
 - [Zhouyi Unification, X1.3](https://github.com/qifei888/yi/blob/main/%E5%91%A8%E6%98%93%E5%A4%A7%E4%B8%80%E7%BB%9F%E8%AE%BAX1.3.doc), §§2.2–2.3.1, gives the layer-counting formula and proposes interpreting Shaoyin and Shaoyang as two states of the same substance.
 - [Zhouyi Foundations](https://github.com/qifei888/yi/blob/main/zhouyi-foundations.en.md), the English translation of the exposition on the symbolic combinations, layers, and changes underlying the hypothesis.
 - [Englert, “Fringe Visibility and Which-Way Information: An Inequality” (1996)](https://doi.org/10.1103/PhysRevLett.77.2154), a quantitative benchmark for two-path interference.

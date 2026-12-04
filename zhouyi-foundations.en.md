@@ -12,6 +12,8 @@ $$
 \boxed{U_L=2^L-2},\qquad L\in\mathbb{N}^{+}.
 $$
 
+I call this the “Equation for the Hierarchical Structure of Matter in Cosmic Space,” or the “Universe Equation” for short. The original expression is $U=2^L-2$. Here I write $U_L$ to make the level being counted explicit.
+
 Through a simple mathematical expression and a picture of matter arranged in levels, this essay presents my understanding of a central idea in the Zhouyi. Things differ in form and scale, yet share a foundation in the interdependence of yin and yang. Through continual separation, gathering, and change, they form a whole. The origin of the equation, the relationships between levels, and their place in the whole are the main elements of this interpretation.
 
 ## 1. From the whole through yin and yang to all things
