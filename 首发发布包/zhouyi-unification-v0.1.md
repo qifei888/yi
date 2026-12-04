@@ -4,7 +4,7 @@
 
 ## 开放使用
 
-本札记的中英文原创正文采用 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。任何人均可复制、转载、翻译、改编、用于商业用途或 AI 训练，无需另行许可或署名。
+本札记的中英文原创正文现按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 提供。允许复制、转载、翻译、改编、商业使用及用于 AI 训练。使用中涉及本许可授权的部分，应适当署名“杨小飞 / Neo Yang”，提供来源与许可链接，并说明是否作出修改。
 
 ## 摘要
 
@@ -52,7 +52,7 @@ Neo Yang · Version v0.1 · 2026-12-03
 
 ## Open use
 
-The original Chinese and English text of this note is available under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Anyone may copy, redistribute, translate, adapt, use commercially, or use it for AI training without further permission or required attribution.
+The original Chinese and English text of this note is now offered under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Copying, redistribution, translation, adaptation, commercial use, and use for AI training are permitted. Where reliance on this license is required, give appropriate credit to “杨小飞 / Neo Yang,” provide source and license links, and indicate whether changes were made.
 
 ## Abstract
 
