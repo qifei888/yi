@@ -67,8 +67,8 @@ I derived this mathematical expression from my reading of the Zhouyi. Qian and K
 
 | Level $L$ | Total combinations $T_L$ | Pure combinations excluded | Material entities $U_L$ | Matter corresponding to this level in the theory |
 | --- | --- | --- | --- | --- |
-| 1 | 2 | `0`, `1` | 0 | Wuji, described as Xiyi (the imperceptible) and emptiness. Concrete matter has yet to appear. This is the common starting point present throughout the universe. |
-| 2 | 4 | `00`, `11` | 2 | Shaoyin and Shaoyang, denoted `01` and `10`, pervading the universe. |
+| 1 | 2 | `0`, `1` | 0 | Wuji, described as Xiyi (the imperceptible) and emptiness, is pure space present throughout the universe. Concrete matter has yet to appear, and all things unfold from this starting point. |
+| 2 | 4 | `00`, `11` | 2 | Shaoyin and Shaoyang, denoted `01` and `10`, pervade the universe. Matter begins to be present in space, providing the common foundation for things to arise, grow, and change, and for perception to occur. |
 | 3 | 8 | `000`, `111` | 6 | Six entities corresponding to the six trigrams remaining after excluding Qian and Kun, represented by `001`, `010`, `011`, `100`, `101`, and `110`. |
 | 4 | 16 | `0000`, `1111` | 14 | Fourteen entities corresponding to the retained four-position combinations, at an intermediate level between the trigrams and the hexagrams. |
 | 5 | 32 | `00000`, `11111` | 30 | Thirty entities corresponding to the retained five-position combinations, at an intermediate level between the trigrams and the hexagrams. |
@@ -80,11 +80,11 @@ $$
 0,\ 2,\ 6,\ 14,\ 30,\ 62,\ 126,\ 254,\ldots
 $$
 
-**Level 1 corresponds to Wuji, described as Xiyi and emptiness, the starting point from which all things arise.** The equation starts counting at level 1. Once the two pure combinations are removed, nothing remains at that level. The first combinations containing both yin and yang appear at level 2. They are `01` and `10`, corresponding respectively to Shaoyin and Shaoyang. The hierarchy of concrete matter begins there.
+**Level 1 corresponds to Wuji, described as Xiyi and emptiness, pure space present throughout the universe and the common starting point from which all things arise.** The equation starts counting at level 1. After excluding the all-yin and all-yang extremes, the number of material entities at this level is zero. The first combinations containing both yin and yang appear at level 2. They are `01` and `10`, corresponding respectively to Shaoyin and Shaoyang. Concrete matter begins to be present in space, and successive levels of matter unfold from there.
 
 ## 5. From a common cosmic starting point to finer and more numerous constituents
 
-Level 1 is Wuji, described as Xiyi and emptiness, the common starting point present throughout the universe. From it unfold the two material entities Shaoyin and Shaoyang at level 2. **Shaoyin and Shaoyang pervade the entire universe and all its levels, forming the common foundation of all things.** This is a basic premise of the hierarchy of matter I draw from the Zhouyi.
+In this theory, Wuji at level 1 corresponds to pure space before concrete matter appears. From it unfold Shaoyin and Shaoyang at level 2, where matter begins to be present in space, providing the common foundation for things to arise, grow, and change, and for perception to occur. **Shaoyin and Shaoyang pervade the entire universe and all its levels, forming the common foundation of all things.** This is a basic premise of the hierarchy of matter I draw from the Zhouyi.
 
 Shaoyin and Shaoyang are present within material objects, between them, and in the space around them. **Things are built up from lower-level matter and arise, grow, and change in a universe pervaded by Shaoyin and Shaoyang.** The levels are ordered by how they compose one another and interweave in space.
 
