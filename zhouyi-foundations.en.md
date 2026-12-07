@@ -2,7 +2,7 @@
 
 A mathematical and physical interpretation of how yin and yang unfold into a layered universe
 
-English translation: 2026-12-04 · [中文原文](易学基础.md)
+English translation: 2026-12-07 · [中文原文](易学基础.md)
 
 Drawing on the Zhouyi ideas that yin and yang are interdependent and that all things take shape level by level, I propose a framework for exploring whether matter at different scales shares a common foundation. Future research on unification in physics can test and develop this framework.
 
@@ -13,6 +13,8 @@ $$
 $$
 
 I call this the “Equation for the Hierarchical Structure of Matter in Cosmic Space,” or the “Universe Equation” for short. The original expression is $U=2^L-2$. Here I write $U_L$ to make the level being counted explicit.
+
+The two central proposals of my framework are the exclusion of the all-yin and all-yang extremes at every level and a hierarchy of matter. The first gives the number of material entities at each level. The second describes how lower-level matter progressively composes higher-level matter and how the levels form a connected universe.
 
 Through a simple mathematical expression and a picture of matter arranged in levels, this essay presents my understanding of a central idea in the Zhouyi. Things differ in form and scale, yet share a foundation in the interdependence of yin and yang. Through continual separation, gathering, and change, they form a whole. The origin of the equation, the relationships between levels, and their place in the whole are the main elements of this interpretation.
 
@@ -57,22 +59,22 @@ $$
 U_L=T_L-2=2^L-2.
 $$
 
-Here $L$ is the level, and $U_L$ counts the combinations retained after excluding pure yin and pure yang. **The term $2^L$ expresses the unfolding of yin and yang. The subtraction of 2 expresses their interdependence in this theory.**
+Here $L$ is the level. Mathematically, $U_L$ counts combinations retained after excluding pure yin and pure yang. In my hypothesis of a hierarchy of matter, it denotes the number of material entities at that level. **The term $2^L$ expresses the unfolding of yin and yang. The subtraction of 2 expresses their interdependence in this theory.**
 
 I derived this mathematical expression from my reading of the Zhouyi. Qian and Kun remain the two extremes of the full system of figures. The two pure states are excluded when I use those figures to interpret concrete matter as containing both yin and yang.
 
-## 4. Combinations at each level and their common starting point
+## 4. Numbers of material entities and their correspondence at each level
 
-| Level $L$ | Total $T_L$ | Pure combinations excluded | Number retained $U_L$ | Interpretation in this theory |
+| Level $L$ | Total combinations $T_L$ | Pure combinations excluded | Material entities $U_L$ | Matter corresponding to this level in the theory |
 | --- | --- | --- | --- | --- |
-| 1 | 2 | `0`, `1` | 0 | Corresponds to Wuji, described as Xiyi (the imperceptible) and emptiness. It is the starting point from which all things arise. |
-| 2 | 4 | `00`, `11` | 2 | Retains `01` and `10`, corresponding to Shaoyin and Shaoyang. |
-| 3 | 8 | `000`, `111` | 6 | Six trigrams remain after excluding the pure-yin and pure-yang extremes from the Eight Trigrams. |
-| 4 | 16 | `0000`, `1111` | 14 | The combinations of yin and yang continue to unfold. |
-| 5 | 32 | `00000`, `11111` | 30 | The combinations of yin and yang continue to unfold. |
-| 6 | 64 | `000000`, `111111` | 62 | Sixty-two hexagrams remain after excluding the pure-yin and pure-yang extremes from the 64 Hexagrams. |
+| 1 | 2 | `0`, `1` | 0 | Wuji, described as Xiyi (the imperceptible) and emptiness. Concrete matter has yet to appear. This is the common starting point present throughout the universe. |
+| 2 | 4 | `00`, `11` | 2 | Shaoyin and Shaoyang, denoted `01` and `10`, pervading the universe. |
+| 3 | 8 | `000`, `111` | 6 | Six entities corresponding to the six trigrams remaining after excluding Qian and Kun, represented by `001`, `010`, `011`, `100`, `101`, and `110`. |
+| 4 | 16 | `0000`, `1111` | 14 | Fourteen entities corresponding to the retained four-position combinations, at an intermediate level between the trigrams and the hexagrams. |
+| 5 | 32 | `00000`, `11111` | 30 | Thirty entities corresponding to the retained five-position combinations, at an intermediate level between the trigrams and the hexagrams. |
+| 6 | 64 | `000000`, `111111` | 62 | Sixty-two entities corresponding to the hexagrams remaining after excluding Qian and Kun. |
 
-The retained counts are
+In this framework, the numbers of material entities at successive levels are
 
 $$
 0,\ 2,\ 6,\ 14,\ 30,\ 62,\ 126,\ 254,\ldots
@@ -80,15 +82,16 @@ $$
 
 **Level 1 corresponds to Wuji, described as Xiyi and emptiness, the starting point from which all things arise.** The equation starts counting at level 1. Once the two pure combinations are removed, nothing remains at that level. The first combinations containing both yin and yang appear at level 2. They are `01` and `10`, corresponding respectively to Shaoyin and Shaoyang. The hierarchy of concrete matter begins there.
 
-## 5. Shaoyin and Shaoyang pervade the universe
+## 5. From a common cosmic starting point to finer and more numerous constituents
 
-**Shaoyin and Shaoyang pervade the entire universe and all its levels, forming the common foundation of all things.** This is a basic premise of the hierarchy of matter I draw from the Zhouyi.
+Level 1 is Wuji, described as Xiyi and emptiness, the common starting point present throughout the universe. From it unfold the two material entities Shaoyin and Shaoyang at level 2. **Shaoyin and Shaoyang pervade the entire universe and all its levels, forming the common foundation of all things.** This is a basic premise of the hierarchy of matter I draw from the Zhouyi.
 
 Shaoyin and Shaoyang are present within material objects, between them, and in the space around them. **Things are built up from lower-level matter and arise, grow, and change in a universe pervaded by Shaoyin and Shaoyang.** The levels are ordered by how they compose one another and interweave in space.
 
-Looking down the hierarchy, finer constituents are more numerous. Looking up, many fine constituents gather into larger wholes. Things differ in form and share a foundation.
+Lower-level matter progressively gathers to form higher-level matter. **Further down, constituents are finer, more widely distributed, and more numerous. Further up, the resulting structures are larger and fewer.** The levels interweave and connect, forming the universe as a whole. This echoes Shao Yong’s words, “The larger, the fewer. The finer, the more numerous.”
 
-Two quantities are involved. The equation $U_L$ counts the types of combination retained at each level. The idea that finer constituents are more numerous concerns the actual number of constituent units. The two basic types, Shaoyin and Shaoyang, can each have many instances. The quantitative relationship between combination types and the actual numbers of units at each level remains open.
+The equation specifies the number of material entities at each level, while this account describes a universe formed through successive aggregation. The quantitative relationship between these counts and the abundance of matter during aggregation remains open, as do the physical definitions and composition rules for the entities at each level.
+
 
 ## 6. Shao Yong's Outer Chapters on Observing Things and the relations between levels
 
@@ -133,9 +136,9 @@ Growth, separation, decline, and gathering follow one another. I therefore under
 
 ### The role of the passage in this theory
 
-The equation counts the combinations retained at each level. Shao Yong's passage informs my interpretation of how levels build on one another, gather, and break down, and of how all things form a whole.
+The equation uses the retained yin–yang combinations to express the number of material entities at each level. Shao Yong's passage informs my interpretation of how levels build on one another, gather, and break down, and of how all things form a whole.
 
-For example, level 2 retains `01` and `10`. Level 3 retains `001`, `010`, `011`, `100`, `101`, and `110`. These are two and six types of yin–yang combination, respectively. In terms of composition, the theory proposes that lower-level matter progressively forms higher-level matter.
+For example, level 2 retains `01` and `10`. Level 3 retains `001`, `010`, `011`, `100`, `101`, and `110`. In the theory’s physical correspondence, level 2 has two entities, Shaoyin and Shaoyang, and level 3 has six entities corresponding to those six combinations. The specific rules by which lower levels compose higher levels remain to be developed.
 
 The idea that Shaoyin and Shaoyang pervade the universe, and the hierarchy of matter described here, are my theoretical interpretation of these ideas.
 
