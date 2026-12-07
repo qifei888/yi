@@ -22,14 +22,14 @@
 
 | 层级 $L$ | 物质数量 $U_L=2^L-2$ | 本框架中的对应 |
 | --- | --- | --- |
-| 1 | 0 | 无极，具体物质尚未出现。 |
-| 2 | 2 | 少阴、少阳，记为 `01`、`10`。 |
+| 1 | 0 | 无极，即希夷、空，遍及整个宇宙的纯空间，具体物质尚未出现。 |
+| 2 | 2 | 少阴、少阳，记为 `01`、`10`。空间中开始有了物质，成为万物生成、生长、变化以及感知活动得以发生的共同基础。 |
 | 3 | 6 | 八卦去掉纯阴、纯阳两端，保留六卦。 |
 | 4 | 14 | 阴阳组合继续展开。 |
 | 5 | 30 | 阴阳组合继续展开。 |
 | 6 | 62 | 六十四卦去掉纯阴、纯阳两端，保留六十二卦。 |
 
-在本框架的物质层级假设中，$L$ 表示层级，$U_L$ 表示这一层的物质数量。第二层有 2 个物质，即少阴、少阳；第三层有 6 个，第四层有 14 个，第五层有 30 个，第六层有 62 个。第一层为无极，即希夷、空，是遍及整个宇宙的共同起点。由此展开，第二层的少阴、少阳充满整个宇宙，下层物质逐层聚合，构成上层物质。越往下，构成越细微、分布越广、数量越繁多；越往上，聚合而成的物质越大、数量越少。这一由细繁而大少、层层构成又彼此贯通的宇宙图景，呼应了邵雍“愈大则愈少，愈细则愈繁”的思想。后续研究需要明确各层物质的物理定义、构成规则及检验方法。
+在本框架的物质层级假设中，$L$ 表示层级，$U_L$ 表示这一层的物质数量。第二层有 2 个物质，即少阴、少阳；第三层有 6 个，第四层有 14 个，第五层有 30 个，第六层有 62 个。第一层为无极，即希夷、空，是遍及整个宇宙的共同起点。在这一层，具体物质尚未出现，所对应的是纯空间。由此展开，第二层出现少阴、少阳，空间中开始有了物质。少阴、少阳充满整个宇宙，构成万物生成、生长、变化以及感知活动得以发生的共同基础。下层物质逐层聚合，构成上层物质。越往下，构成越细微、分布越广、数量越繁多；越往上，聚合而成的物质越大、数量越少。这一由细繁而大少、层层构成又彼此贯通的宇宙图景，呼应了邵雍“愈大则愈少，愈细则愈繁”的思想。后续研究需要明确各层物质的物理定义、构成规则及检验方法。
 
 ## 核心假说 H1
 
@@ -89,14 +89,14 @@ Zhouyi Unification outlines a Zhouyi-inspired hierarchical framework for matter 
 
 | Level $L$ | Number of material entities $U_L=2^L-2$ | Correspondence in this framework |
 | --- | --- | --- |
-| 1 | 0 | Wuji, before concrete matter appears. |
-| 2 | 2 | Shaoyin and Shaoyang, denoted `01` and `10`. |
+| 1 | 0 | Wuji, described as Xiyi and emptiness: pure space present throughout the universe, before concrete matter appears. |
+| 2 | 2 | Shaoyin and Shaoyang, denoted `01` and `10`. Matter begins to be present in space, providing the common foundation for things to arise, grow, and change, and for perception to occur. |
 | 3 | 6 | Six trigrams remain after excluding the all-yin and all-yang extremes. |
 | 4 | 14 | Combinations of yin and yang continue to unfold. |
 | 5 | 30 | Combinations of yin and yang continue to unfold. |
 | 6 | 62 | Sixty-two hexagrams remain after excluding the all-yin and all-yang extremes. |
 
-In this hypothesis of a hierarchy of matter, $L$ denotes the level and $U_L$ the number of material entities at that level. Level 2 has 2 entities, Shaoyin and Shaoyang. Level 3 has 6, level 4 has 14, level 5 has 30, and level 6 has 62. Level 1 is Wuji, described as Xiyi and emptiness, the common starting point present throughout the universe. From this starting point unfold Shaoyin and Shaoyang at level 2, pervading the entire universe. Lower-level matter progressively gathers to form higher-level matter. Further down, constituents are finer, more widely distributed, and more numerous. Further up, the resulting material structures are larger and fewer. This picture of interconnected levels, extending from numerous fine constituents to fewer large structures, echoes Shao Yong’s words, “The larger, the fewer. The finer, the more numerous.” Further research must define the entities physically, specify composition rules, and establish ways to test the hypothesis.
+In this hypothesis of a hierarchy of matter, $L$ denotes the level and $U_L$ the number of material entities at that level. Level 2 has 2 entities, Shaoyin and Shaoyang. Level 3 has 6, level 4 has 14, level 5 has 30, and level 6 has 62. Level 1 is Wuji, described as Xiyi and emptiness, the common starting point present throughout the universe. At this level, concrete matter has yet to appear, and the level corresponds to pure space. From it unfold Shaoyin and Shaoyang at level 2, where matter begins to be present in space. Shaoyin and Shaoyang pervade the universe, providing the common foundation for things to arise, grow, and change, and for perception to occur. Lower-level matter progressively gathers to form higher-level matter. Further down, constituents are finer, more widely distributed, and more numerous. Further up, the resulting material structures are larger and fewer. This picture of interconnected levels, extending from numerous fine constituents to fewer large structures, echoes Shao Yong’s words, “The larger, the fewer. The finer, the more numerous.” Further research must define the entities physically, specify composition rules, and establish ways to test the hypothesis.
 
 ## Core hypothesis H1
 
