@@ -4,6 +4,8 @@
 
 **Zhouyi Unification** is a Zhouyi-inspired hierarchical framework for matter, with open questions for researchers and AI studying unification in physics.
 
+v0.1 已于 2026-12-07 在 [Zenodo 正式公开](https://zenodo.org/records/24913342)，收录八份中英文资料，采用 CC BY 4.0。版本 DOI 为 [10.5281/zenodo.24913342](https://doi.org/10.5281/zenodo.24913342)。
+
 [阅读中英文 v0.1 研究札记](首发研究札记.md) · [核心假说 H1](首发研究札记.md#核心假说-h1) · [层间构成 M1](首发研究札记.md#m1--层间构成) · [状态演化与观测 P1](首发研究札记.md#p1--状态演化与观测)
 
 ## 原始资料

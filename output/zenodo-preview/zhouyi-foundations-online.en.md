@@ -2,7 +2,7 @@
 
 A mathematical and physical interpretation of how yin and yang unfold into a layered universe
 
-English translation: 2026-12-07 · [中文原文](https://github.com/qifei888/yi/blob/main/%E6%98%93%E5%AD%A6%E5%9F%BA%E7%A1%80.md)
+English translation: 2026-12-07 · [中文原文](https://zenodo.org/records/24913342/preview/%E6%98%93%E5%AD%A6%E5%9F%BA%E7%A1%80-%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB%E7%89%88.md?preview=1)
 
 Drawing on the Zhouyi ideas that yin and yang are interdependent and that all things take shape level by level, I propose a framework for exploring whether matter at different scales shares a common foundation. Future research on unification in physics can test and develop this framework.
 
