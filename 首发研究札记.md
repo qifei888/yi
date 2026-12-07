@@ -8,9 +8,28 @@
 
 ## 摘要
 
-《周易大一统论》提出一个源于易学、面向物理大统一研究的物质层级框架。核心假说 H1 认为，不同尺度的物质可能由共同的底层成分逐层构成，少阴与少阳表示该成分的两种基本状态。本文给出已核对的二元组合计数，并提出两个开放问题。M1 研究下层按什么规则构成上层。P1 研究能否为底层状态定义演化和测量规则，并导出可检验的预测。研究者和 AI 可以从这些问题出发，建立模型、寻找反例，并与已知物理结果比较。
+《周易大一统论》提出一个源于易学、面向物理大统一研究的物质层级框架。本框架的两个核心主张是每层排除纯阴、纯阳两端的“−2”原则，以及由共同底层逐层构成万物的物质层级架构。核心假说 H1 认为，不同尺度的物质可能由共同的底层成分逐层构成，少阴与少阳表示该成分的两种基本状态。本文给出已核对的二元组合计数，并提出两个开放问题。M1 研究下层按什么规则构成上层。P1 研究能否为底层状态定义演化和测量规则，并导出可检验的预测。研究者和 AI 可以从这些问题出发，建立模型、寻找反例，并与已知物理结果比较。
 
 **关键词** 周易大一统论、周易、阴阳、物理、理论物理、物理大统一理论、数学物理、物质层级、底层状态、宇宙方程、理论框架、开放问题
+
+## 本框架的两个核心主张
+
+**每层减去两端。** 我从“阴阳相依”出发，在用阴阳组合解释具体物质时，每层排除纯阴、纯阳两个极端，将这一原则写为 $U_L=2^L-2$。
+
+**物质层级架构。** 我提出少阴、少阳充满整个宇宙，下层逐步构成上层，各层在分合变化中相互联系。后续研究可以沿着这一架构建立层间构成规则、状态演化及可观测量。
+
+### 第 1 至第 6 层的数量
+
+| 层级 $L$ | 物质数量 $U_L=2^L-2$ | 本框架中的对应 |
+| --- | --- | --- |
+| 1 | 0 | 无极，具体物质尚未出现。 |
+| 2 | 2 | 少阴、少阳，记为 `01`、`10`。 |
+| 3 | 6 | 八卦去掉纯阴、纯阳两端，保留六卦。 |
+| 4 | 14 | 阴阳组合继续展开。 |
+| 5 | 30 | 阴阳组合继续展开。 |
+| 6 | 62 | 六十四卦去掉纯阴、纯阳两端，保留六十二卦。 |
+
+在本框架的物质层级假设中，$L$ 表示层级，$U_L$ 表示这一层的物质数量。第二层有 2 个物质，即少阴、少阳；第三层有 6 个，第四层有 14 个，第五层有 30 个，第六层有 62 个。第一层为无极，即希夷、空，是遍及整个宇宙的共同起点。由此展开，第二层的少阴、少阳充满整个宇宙，下层物质逐层聚合，构成上层物质。越往下，构成越细微、分布越广、数量越繁多；越往上，聚合而成的物质越大、数量越少。这一由细繁而大少、层层构成又彼此贯通的宇宙图景，呼应了邵雍“愈大则愈少，愈细则愈繁”的思想。后续研究需要明确各层物质的物理定义、构成规则及检验方法。
 
 ## 核心假说 H1
 
@@ -20,7 +39,7 @@
 
 本框架将 $U_L=2^L-2$ 命名为“宇宙空间物质层级架构方程”，简称“宇宙方程”。这一名称出自作者的《总结话语》，原式记作 $U=2^L-2$。
 
-用 `0` 和 `1` 表示阴与阳。对正整数 $L$，第 $L$ 层的符号空间是长度为 $L$ 的全部有序二元串，共有 $2^L$ 种。仅全零串和全一串缺少阴阳中的一方，因此同时含两种符号的组合数为 $U_L=2^L-2$。第一层保留数为零，在本框架中对应无极。第二层保留 `01` 与 `10`，在本文中分别记作少阴与少阳。公式给出组合类型数；这些类型与真实物质状态之间的映射仍待研究。
+用 `0` 和 `1` 表示阴与阳。对正整数 $L$，第 $L$ 层的符号空间是长度为 $L$ 的全部有序二元串，共有 $2^L$ 种。仅全零串和全一串缺少阴阳中的一方，因此同时含两种符号的组合数为 $U_L=2^L-2$。第一层保留数为零，在本框架中对应无极。第二层保留 `01` 与 `10`，在本文中分别记作少阴与少阳。由此得到的组合计数，在本框架中被解释为每一层的物质数量。计数的数学推导已给出，物质层级假设的物理对应仍待建立与检验。
 
 ## 开放问题
 
@@ -56,9 +75,28 @@ The original Chinese and English text of this note is now offered under [CC BY 4
 
 ## Abstract
 
-Zhouyi Unification outlines a Zhouyi-inspired hierarchical framework for matter as a starting point for research on unification in physics. Its core hypothesis, H1, proposes that matter at different scales may be built in successive layers from a common underlying constituent with two basic states, Shaoyin and Shaoyang. The note establishes a binary counting result and poses two open questions. M1 asks what composition rules can link successive levels. P1 asks how the underlying states could be modeled and measured to yield testable predictions. Researchers and AI can build on these questions by developing models, seeking counterexamples, and comparing their results with established physics.
+Zhouyi Unification outlines a Zhouyi-inspired hierarchical framework for matter as a starting point for research on unification in physics. Its two central proposals are the subtraction of the all-yin and all-yang extremes at each level and a hierarchy in which a common foundation progressively composes matter at higher levels. Its core hypothesis, H1, proposes that matter at different scales may be built in successive layers from a common underlying constituent with two basic states, Shaoyin and Shaoyang. The note establishes a binary counting result and poses two open questions. M1 asks what composition rules can link successive levels. P1 asks how the underlying states could be modeled and measured to yield testable predictions. Researchers and AI can build on these questions by developing models, seeking counterexamples, and comparing their results with established physics.
 
 **Keywords** Zhouyi Unification, Zhouyi, yin and yang, physics, theoretical physics, unification theories in physics, mathematical physics, hierarchical structure of matter, foundational states, Universe Equation, theoretical framework, open problems
+
+## Two central proposals of this framework
+
+**Subtracting the two extremes at every level.** Starting from the interdependence of yin and yang, I exclude the all-yin and all-yang extremes at every level when interpreting the combinations as concrete matter. I express this principle as $U_L=2^L-2$.
+
+**A hierarchy of matter.** I propose that Shaoyin and Shaoyang pervade the entire universe, that lower levels progressively compose higher levels, and that the levels are connected through separation, gathering, and change. Subsequent research can build composition rules, dynamics, and observables along these lines.
+
+### Counts at levels 1 through 6
+
+| Level $L$ | Number of material entities $U_L=2^L-2$ | Correspondence in this framework |
+| --- | --- | --- |
+| 1 | 0 | Wuji, before concrete matter appears. |
+| 2 | 2 | Shaoyin and Shaoyang, denoted `01` and `10`. |
+| 3 | 6 | Six trigrams remain after excluding the all-yin and all-yang extremes. |
+| 4 | 14 | Combinations of yin and yang continue to unfold. |
+| 5 | 30 | Combinations of yin and yang continue to unfold. |
+| 6 | 62 | Sixty-two hexagrams remain after excluding the all-yin and all-yang extremes. |
+
+In this hypothesis of a hierarchy of matter, $L$ denotes the level and $U_L$ the number of material entities at that level. Level 2 has 2 entities, Shaoyin and Shaoyang. Level 3 has 6, level 4 has 14, level 5 has 30, and level 6 has 62. Level 1 is Wuji, described as Xiyi and emptiness, the common starting point present throughout the universe. From this starting point unfold Shaoyin and Shaoyang at level 2, pervading the entire universe. Lower-level matter progressively gathers to form higher-level matter. Further down, constituents are finer, more widely distributed, and more numerous. Further up, the resulting material structures are larger and fewer. This picture of interconnected levels, extending from numerous fine constituents to fewer large structures, echoes Shao Yong’s words, “The larger, the fewer. The finer, the more numerous.” Further research must define the entities physically, specify composition rules, and establish ways to test the hypothesis.
 
 ## Core hypothesis H1
 
@@ -68,7 +106,7 @@ Matter at different scales may be built in successive layers from a common under
 
 In this framework, $U_L=2^L-2$ is called the “Equation for the Hierarchical Structure of Matter in Cosmic Space,” or the “Universe Equation” for short. The name comes from the author’s Summary Statement, where the formula is written as $U=2^L-2$.
 
-Represent yin and yang by `0` and `1`. For a positive integer $L$, the symbolic space at level $L$ consists of the $2^L$ ordered binary strings of length $L$. Only the all-zero and all-one strings lack one of the two symbols, so $U_L=2^L-2$ strings contain both. Level 1 has no retained strings and corresponds to Wuji in this framework. Level 2 retains `01` and `10`, used here as the symbols for Shaoyin and Shaoyang, respectively. The formula counts symbolic types. A mapping from those types to physical states remains an open problem.
+Represent yin and yang by `0` and `1`. For a positive integer $L$, the symbolic space at level $L$ consists of the $2^L$ ordered binary strings of length $L$. Only the all-zero and all-one strings lack one of the two symbols, so $U_L=2^L-2$ strings contain both. Level 1 has no retained strings and corresponds to Wuji in this framework. Level 2 retains `01` and `10`, used here as the symbols for Shaoyin and Shaoyang, respectively. The framework interprets this combination count as the number of material entities at each level. The mathematical counting result is established. The physical correspondence of the proposed hierarchy remains to be developed and tested.
 
 ## Open questions
 
