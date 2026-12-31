@@ -1,29 +1,158 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>第五课 · 相位与出口概率</title>
-<style>:root{color-scheme:light dark;--font-size-base:1.3rem;--viz-series-1:#168e87;--viz-series-2:#9881df}body{max-width:650px;margin:8vh auto;padding:1em;font:18px/1.7 system-ui}select,input{display:block;width:100%;font:inherit;margin:10px 0;accent-color:var(--viz-series-1)}.progress{background:#8883;border-radius:8px;overflow:hidden}.progress-bar{height:18px}h3{margin:0}.text-small{font-size:.9em}</style><body>
-<div id="pathphase" style="display:grid;gap:var(--font-size-base)">
-<h3>合束后的出口概率</h3>
-<div class="viz-controls"><label class="form-label">制备方式<select class="form-select"><option>等权相干叠加（初始加号态）</option><option>等权随机混合</option></select></label></div>
-<label class="form-label">第二路附加相位　<output class="tabular-nums">0°</output><input class="form-range" type="range" min="0" max="360" step="5" value="0"></label>
-<div aria-live="polite" class="tabular-nums">
-<div>A 口　<span></span></div><div class="progress" aria-hidden="true"><div class="progress-bar" style="background:var(--viz-series-1)"></div></div>
-<div style="margin-top:var(--font-size-base)">B 口　<span></span></div><div class="progress" aria-hidden="true"><div class="progress-bar" style="background:var(--viz-series-2)"></div></div>
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第五课 · 双路径干涉实验</title>
+<style>
+*{box-sizing:border-box}
+:root{--a:#08776c;--b:#6851b7;--line:#dce3e7;--ink:#132c38}
+body{margin:0;background:#f2f5f6;color:var(--ink);font:16px/1.6 system-ui,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1050px;margin:auto;padding:32px 24px}
+h1,h2,p{margin:0}h1{font-size:clamp(24px,4vw,34px);letter-spacing:.02em}h2{font-size:18px}
+small{color:var(--a);font-weight:650;letter-spacing:.12em}
+nav,.switch{display:flex;gap:5px;background:#e3e9eb;border-radius:13px;padding:5px}
+nav{margin:18px 0}
+button{cursor:pointer;color:inherit;font:inherit;font-weight:550;background:transparent;border:0;border-radius:9px;flex:1;padding:9px 3px;min-height:42px}
+button:hover{background:#ffffff85}button[aria-pressed=true]{background:white;box-shadow:0 2px 5px #18374718;color:var(--a)}
+nav button[aria-pressed=true]{background:#0b7269;color:white}
+.grid{display:grid;grid-template-columns:1fr 1.03fr;background:white;border-radius:22px;box-shadow:0 6px 30px #1027330a}
+figure{margin:0;background:#112635;color:#f2fbff;padding:23px;border-radius:21px}
+figcaption{color:#bdd2db;font-size:15px;min-height:48px;margin-top:5px}
+svg{display:block;width:100%;max-width:450px;margin:auto;text-anchor:middle;font-size:16px;fill:#eef9fa}
+.wire{fill:none;stroke:#72ddcc;stroke-width:2.3;marker-end:url(#tip)}
+.off .wire{stroke:#8396a0;stroke-dasharray:5 6;marker-end:none}
+.off{opacity:.58}
+.node{fill:#203d4c;stroke:#547381}
+.sub{fill:#bcd3dc;font-size:14px}
+section{padding:26px 30px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:5px}
+output,.value{font-size:23px;font-weight:700;color:var(--a)}
+input{width:100%;margin:0;height:35px;accent-color:var(--a);cursor:pointer}
+.ticks{display:flex;justify-content:space-between;margin:0 -6px}
+.ticks button{font-size:14px;flex:none;padding:6px 8px;color:#45606c}
+.ticks [aria-pressed=true]{background:#e3f5ef;color:var(--a);box-shadow:none}
+hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+.track{background:#edf1f3;border-radius:6px;overflow:hidden;height:12px}
+.track div{height:100%;background:var(--a)}
+#bbar{background:var(--b)}#bval{color:var(--b)}
+.prob{margin-top:9px}
+.note{padding:14px 16px;border-radius:12px;background:#edf7f4;margin-top:20px;font-size:15px}
+.note b{color:var(--a);display:block;margin-bottom:4px}
+.muted{color:#526976;font-size:14px;margin-top:5px}
+.switch{margin-top:9px;font-size:14px}
+[hidden]{display:none!important}
+details{margin-top:16px;padding:14px 20px;background:white;border-radius:13px}summary{font-weight:600;cursor:pointer}
+details p{margin-top:10px}table{width:100%;border-collapse:collapse;text-align:center;font-size:14px;margin-top:12px}
+td,th{border-bottom:1px solid var(--line);padding:7px 1px}
+@media(max-width:780px){main{padding:16px 10px}.grid{display:block}section,figure{padding:17px}svg{max-width:350px}figcaption{min-height:0}nav{margin:12px 0}body{font-size:15px}details{padding:12px}}
+</style></head>
+<body><main>
+<small>量子力学　/　第 05 课</small>
+<h1>相位如何改变出口概率？</h1>
+<nav aria-label="制备方式"><button aria-pressed="true">等权相干叠加</button><button aria-pressed="false">等权随机混合</button></nav>
+<div class="grid">
+<figure>
+<h2 id="title"></h2><figcaption id="desc"></figcaption>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 432" role="img" aria-labelledby="chartTitle">
+<title id="chartTitle"></title>
+<defs>
+<marker id="tip" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0L6 3L0 6Z" fill="#72ddcc"/></marker>
+<g id="dial"><circle r="25" fill="#0d202d" stroke="#7496a4"/><path d="M-19 0H19M0 -19V19" stroke="#456270"/></g>
+<g id="arrow"><path d="M0 0H19M12 -6L19 0L12 6" stroke="#83f1d6" stroke-linecap="round" stroke-width="3" fill="none"/></g>
+</defs>
+<circle cx="200" cy="21" r="6" fill="#83f1d6"/><text x="254" y="27" class="sub">单粒子源</text>
+<path class="wire" d="M200 30V52"/>
+<rect class="node" x="110" y="54" width="180" height="40" rx="9"/><text id="prep" x="200" y="80"></text>
+<g id="left">
+<path class="wire" d="M165 94Q165 113 96 113Q79 113 79 136"/>
+<text x="79" y="158">路径 1</text>
+<use href="#dial" x="79" y="199"/><use href="#arrow" x="79" y="199" id="arr1"/>
+<text x="79" y="249" class="sub" id="ltext"></text>
+<path class="wire" d="M79 260V272Q79 287 100 287H146Q165 287 165 305"/>
+</g>
+<g id="right">
+<path class="wire" d="M235 94Q235 113 304 113Q321 113 321 136"/>
+<text x="321" y="158">路径 2</text>
+<use href="#dial" x="321" y="199"/><use href="#arrow" id="arr2"/>
+<text id="rtext" x="321" y="249" class="sub"></text>
+<path class="wire" d="M321 260V272Q321 287 300 287H254Q235 287 235 305"/>
+</g>
+<text x="200" y="191" class="sub" id="relation"></text>
+<text x="200" y="218" id="angle" fill="#83f1d6"></text>
+<rect class="node" x="110" y="307" width="180" height="39" rx="9"/><text x="200" y="332">BS2　平衡合束器</text>
+<path class="wire" d="M165 346Q165 362 105 362Q79 362 79 380"/>
+<path class="wire" d="M235 346Q235 362 295 362Q321 362 321 380"/>
+<rect x="8" y="382" width="142" height="42" fill="#82e2d0" rx="10"/><rect x="250" y="382" width="142" height="42" fill="#cbbdff" rx="10"/>
+<g fill="#102737" font-weight="bold"><text x="79" y="409" id="A"></text><text x="321" y="409" id="B"></text></g>
+</svg>
+<div id="legend" style="font-size:14px;color:#bdd2db"></div>
+</figure>
+<section>
+<div id="choice" hidden><h2>查看一次制备</h2><div class="switch"><button>只选路径 1</button><button>只选路径 2</button></div><p class="muted">两种情况各占一半。切换按钮可分别查看。</p><hr></div>
+<div class="row"><h2><label for="phase">路径 2 的附加相位</label></h2><output for="phase" id="degree"></output></div>
+<input id="phase" type="range" min="0" max="360" step="5" value="0">
+<div class="ticks"><button>0°</button><button>90°</button><button>180°</button><button>270°</button><button>360°</button></div>
+<hr>
+<h2>合束后测出口</h2>
+<div aria-live="polite">
+<div class="row prob"><b>探测器 A</b><span class="value" id="aval"></span></div><div class="track"><div id="abar"></div></div>
+<div class="row prob"><b>探测器 B</b><span class="value" id="bval"></span></div><div class="track"><div id="bbar"></div></div>
 </div>
-<div class="text-small">直接测路径　路径 1　50%　 ·　路径 2　50%</div>
-</div>
+<div class="note"><b id="why"></b><p id="explain"></p></div>
+<hr>
+<h2>如果直接测路径</h2>
+<div class="row" style="margin-top:8px"><b>路径 1　50%</b><b>路径 2　50%</b></div>
+<p id="direct" class="muted"></p>
+</section></div>
+<details><summary>对照计算　为什么有时都是 50%？</summary>
+<p>按本课的 BS2 约定，A 口把两路概率幅相加，B 口把它们相减，再各除以 √2。最后取模平方得到概率。</p>
+<p><b>等权相干叠加</b>　初始为加号态。移相后两路概率幅为 1/√2 和 e<sup>iφ</sup>/√2。因此 P(A) = (1 + cos φ)/2，P(B) = (1 − cos φ)/2。</p>
+<p><b>等权随机混合</b>　只选路径 1 时，出口概率幅为 1/√2 和 1/√2。只选路径 2 时，出口概率幅为 e<sup>iφ</sup>/√2 和 −e<sup>iφ</sup>/√2。四个幅度的模平方都是 1/2。两种制备按各自占比平均后仍然各半。</p>
+<table><thead><tr><th>附加相位</th><th>相干叠加 A / B</th><th>随机混合 A / B</th></tr></thead>
+<tbody id="compare"></tbody></table>
+<p>试着先把相位调到 90°，切换两种制备方式。接着调到 180° 再比较。仅凭一次相位设置下的 50% / 50%，无法判断是否存在相干性。</p>
+</details>
+</main>
 <script>
-(()=>{
-const r=document.getElementById('pathphase'),s=r.querySelector('select'),x=r.querySelector('input')
-function draw(){
-r.querySelector('output').textContent=x.value+'°'
-let a=s.selectedIndex?50:50+50*Math.cos(x.value*Math.PI/180)
-r.querySelectorAll('.progress-bar').forEach((b,i)=>{
-let v=Number((i?100-a:a).toFixed(1))+'%'
-b.style.width=v
-r.querySelectorAll('span')[i].textContent=v
-})
+const el=id=>document.getElementById(id), put=(id,v)=>el(id).textContent=v;
+const buttons=s=>Array.from(document.querySelectorAll(s+' button'));
+const modes=buttons('nav'), paths=buttons('.switch'), ticks=buttons('.ticks');
+let mix=0,path=0;
+const select=(items,index)=>items.forEach((b,i)=>b.setAttribute('aria-pressed',i===index));
+const chance=d=>50+50*Math.cos(d*Math.PI/180);
+const pct=n=>Number(n.toFixed(1))+'%';
+function render(){
+ const d=Number(el('phase').value), a=mix?50:chance(d),L=!mix||!path,R=!mix||path;
+ select(modes,mix);select(paths,path);select(ticks,d/90);
+ el('choice').hidden=!mix;
+ put('degree',d+'°');el('phase').setAttribute('aria-valuetext',d+' 度');
+ put('title',mix?'每次随机选一条路径':'每次制备同一个加号态');
+ put('desc',mix?'源头以相同概率选路。图中实线表示这次选中的输入，虚线表示另一路没有输入。':'BS1 使同一粒子在两条路径上的概率幅大小相等。调节路径 2 的移相器，观察两根指针的夹角。');
+ put('prep',mix?'随机选路 · 各 50%':'BS1　平衡分束器');
+ for(const [id,on] of [['left',L],['right',R]])el(id).classList.toggle('off',!on);
+ el('arr1').style.display=L?'':'none';el('arr2').style.display=R?'':'none';
+ el('arr2').setAttribute('transform','translate(321 199) rotate('+(-d)+')');
+ put('ltext',L?(mix?'相位 0°':'参考相位 0°'):'无输入');put('rtext',R?'移相器 +'+d+'°':'无输入');
+ put('relation',mix?'本次输入':'相对相位');put('angle',mix?'仅路径 '+(path+1):d+'°');
+ put('legend',mix?'两条出口箭头表示可能的探测结果。一次只会有一个探测器响应。':'圆内指针表示概率幅的相位方向。两条实线表示同一量子态的两个分量。');
+ for(const [id,n] of [['a',a],['b',100-a]]){
+  put(id.toUpperCase(),id.toUpperCase()+' 口　'+pct(n));put(id+'val',pct(n));el(id+'bar').style.width=pct(n);
+ }
+ put('chartTitle',el('title').textContent+'，'+el('angle').textContent+'，'+el('A').textContent+'，'+el('B').textContent);
+ let h,t;
+ if(mix){
+ h='单路输入，平衡合束器把概率均分';
+ t=path?'移相器会转动路径 2 的指针。路径 1 没有输入，因此这个角度只给整个输入态增加共同相位，两个出口仍各占一半。':'这次只有路径 1 有输入。移相器在空着的路径 2 上，调节它不会改变结果。切换到路径 2，看看指针会怎样变化。';
+ }else if(d===0||d===360){h='同向相加，全部从 A 口出';t='两个指针方向相同。A 口将两个幅度相加，B 口将它们相减，结果恰好为零。试试 180°。'}
+ else if(d===180){h='方向相反，全部从 B 口出';t='此时是减号态。A 口的两个幅度相加为零，B 口相减时两个贡献相互增强。'}
+ else if(d===90||d===270){h='指针垂直，两个出口各占一半';t='两路幅度相加、相减后的模相等。此时仍有相干性，继续调相位就能看出与随机混合的区别。'}
+ else{h=a>50?'A 口更容易探测到粒子':'B 口更容易探测到粒子';t='A 口取两路幅度的和，B 口取差。现在'+(a>50?'和的模更大，A':'差的模更大，B')+' 口概率为 '+pct(Math.max(a,100-a))+'。'}
+ put('why',h);put('explain',t);
+ put('direct','另取一批粒子，在 BS2 前测路径。'+(mix?'整批统计反映源头各半的选路比例，图中只展示其中一次制备。':'两路幅度的模相等，改变方向不会改变各自的模平方。'));
 }
-s.onchange=x.oninput=draw
-draw()
-})()
-</script>
-</body></html>
+modes.forEach((b,i)=>b.onclick=()=>{mix=i;render()});
+paths.forEach((b,i)=>b.onclick=()=>{path=i;render()});
+ticks.forEach((b,i)=>{b.onclick=()=>{el('phase').value=i*90;render()};
+ const row=el('compare').insertRow(),a=chance(90*i);
+ for(const v of [b.textContent,pct(a)+' / '+pct(100-a),'50% / 50%'])row.insertCell().textContent=v;});
+el('phase').oninput=render;render();
+</script></body></html>
