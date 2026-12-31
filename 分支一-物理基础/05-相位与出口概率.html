@@ -1,0 +1,29 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>第五课 · 相位与出口概率</title>
+<style>:root{color-scheme:light dark;--font-size-base:1.3rem;--viz-series-1:#168e87;--viz-series-2:#9881df}body{max-width:650px;margin:8vh auto;padding:1em;font:18px/1.7 system-ui}select,input{display:block;width:100%;font:inherit;margin:10px 0;accent-color:var(--viz-series-1)}.progress{background:#8883;border-radius:8px;overflow:hidden}.progress-bar{height:18px}h3{margin:0}.text-small{font-size:.9em}</style><body>
+<div id="pathphase" style="display:grid;gap:var(--font-size-base)">
+<h3>合束后的出口概率</h3>
+<div class="viz-controls"><label class="form-label">制备方式<select class="form-select"><option>等权相干叠加（初始加号态）</option><option>等权随机混合</option></select></label></div>
+<label class="form-label">第二路附加相位　<output class="tabular-nums">0°</output><input class="form-range" type="range" min="0" max="360" step="5" value="0"></label>
+<div aria-live="polite" class="tabular-nums">
+<div>A 口　<span></span></div><div class="progress" aria-hidden="true"><div class="progress-bar" style="background:var(--viz-series-1)"></div></div>
+<div style="margin-top:var(--font-size-base)">B 口　<span></span></div><div class="progress" aria-hidden="true"><div class="progress-bar" style="background:var(--viz-series-2)"></div></div>
+</div>
+<div class="text-small">直接测路径　路径 1　50%　 ·　路径 2　50%</div>
+</div>
+<script>
+(()=>{
+const r=document.getElementById('pathphase'),s=r.querySelector('select'),x=r.querySelector('input')
+function draw(){
+r.querySelector('output').textContent=x.value+'°'
+let a=s.selectedIndex?50:50+50*Math.cos(x.value*Math.PI/180)
+r.querySelectorAll('.progress-bar').forEach((b,i)=>{
+let v=Number((i?100-a:a).toFixed(1))+'%'
+b.style.width=v
+r.querySelectorAll('span')[i].textContent=v
+})
+}
+s.onchange=x.oninput=draw
+draw()
+})()
+</script>
+</body></html>
